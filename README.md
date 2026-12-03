@@ -9,7 +9,7 @@ A small setup pack for traditional, predictable mouse behavior on macOS, powered
 
 ## Install
 
-Requires macOS and an internet connection. Prepared for an Apple silicon MacBook Air; physical device testing is still pending.
+Requires macOS and an internet connection. Tested by the author on a MacBook Air M3.
 
 1. Download this repository as a ZIP and extract it.
 2. Open Terminal, type `bash `, drag `Apply.command` into the window, and press Return. Alternatively, double-click `Apply.command` if Finder allows it.
@@ -36,7 +36,7 @@ Run `bash Undo.command` from this folder (or double-click it). This quits Linear
 
 ## Validation
 
-Shell syntax, JSON parsing, mouse-only rule scope, direction selection, repeated application, and undo were checked on Linux with mocked macOS commands. macOS installation, permissions, and physical mouse/trackpad behavior have not yet been tested. Please report your macOS version and mouse model with issues.
+Shell syntax, JSON parsing, mouse-only rule scope, direction selection, repeated application, and undo were checked on Linux with mocked macOS commands. The original setup pack was tested successfully by the author on a MacBook Air M3. The publishing revision adds automatic scroll-direction detection and changes backup filenames; those changes passed mocked checks but still need a Mac retest. Please report your macOS version and mouse model with issues.
 
 ## Credits
 
